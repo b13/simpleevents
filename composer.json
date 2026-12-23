@@ -2,6 +2,12 @@
 	"name": "b13/simpleevents",
 	"type": "typo3-cms-extension",
 	"description": "Events - Add events in a simple way",
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=simpleevents",
+	"support": {
+		"docs": "https://github.com/b13/simpleevents#readme",
+		"source": "https://github.com/b13/simpleevents",
+		"issues": "https://github.com/b13/simpleevents/issues"
+	},
 	"license": "GPL-2.0-or-later",
 	"keywords": ["TYPO3 CMS", "Events"],
 	"require": {
@@ -18,7 +24,7 @@
 	"extra": {
 		"typo3/cms": {
 			"extension-key": "simpleevents",
-			"version": "6.0.2",
+			"version": "6.0.4",
 			"Package": {
 				"providesPackages": {}
 			}
